@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/basecamp/surfguard.git
-  revision: 63c7669af2eb6b99b128eb5ec96972a45b3e2e82
+  revision: e591aedeb3885be9d34f8d23567f370133f273a3
   specs:
     surfguard (0.2.0)
 
